@@ -1,0 +1,140 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Swiss & High-Contrast",
+  "color_palette": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F3F4F6",
+      "tertiary": "#E5E7EB"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#4B5563",
+      "tertiary": "#9CA3AF"
+    },
+    "brand": {
+      "primary": "#002FA7",
+      "primary_hover": "#00227A",
+      "accent": "#FFCC00",
+      "alert": "#D92D20"
+    },
+    "borders": {
+      "default": "#E5E7EB",
+      "focus": "#002FA7"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl tracking-tighter font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-xl md:text-2xl tracking-tight font-semibold",
+      "h4": "text-lg font-medium tracking-tight",
+      "body": "text-base leading-relaxed",
+      "label": "text-xs uppercase tracking-[0.2em] font-semibold"
+    }
+  },
+  "spacing_and_layout": {
+    "landing_page": {
+      "grid_mode": "MODE A: TETRIS GRID",
+      "spacing": "Generous (p-8, p-12, p-24)",
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "alignment": "Optical alignment, asymmetrical balance"
+    },
+    "dashboard": {
+      "grid_mode": "MODE B: CONTROL ROOM",
+      "spacing": "Tight (p-4, p-6, gap-4, gap-6)",
+      "layout_structure": "Sidebar (240px) + Main Content Area",
+      "alignment": "Strict grid hierarchy, left-aligned data"
+    }
+  },
+  "surfaces_and_borders": {
+    "landing_header": "Crystal Glass: backdrop-blur-xl bg-white/70 border-b border-black/5",
+    "dashboard_cards": "Flat background, 1px subtle border (border-border), no shadow. On hover: -translate-y-1, shadow-lg",
+    "inputs": "Solid 1px border, high contrast focus state (ring-2 ring-primary)",
+    "images": "Face detection bounding boxes should be 2px solid #FFCC00 (Warning Yellow) with no background to highlight faces clearly."
+  },
+  "components_strategy": {
+    "marketing": {
+      "structure": "Pure HTML/Tailwind. Asymmetrical bento grids. No Shadcn wrappers for layout.",
+      "interactions": "Shadcn for any forms, deeply customized to match Swiss Brutalist look."
+    },
+    "dashboard": {
+      "structure": "Shadcn UI components. Cardless or minimal flat cards.",
+      "forms": "Shadcn Form, Input, Select. Left-aligned labels.",
+      "tables": "Shadcn Table for folders and files. Dense spacing.",
+      "modals": "Shadcn Dialog for folder assignment and face cluster renaming."
+    }
+  },
+  "motion_and_interaction": {
+    "hover_states": "Buttons must explicitly define hover text colors (e.g., hover:bg-[#002FA7] hover:text-white).",
+    "focus_states": "High contrast focus rings.",
+    "transitions": "transition-all duration-200 ease-in-out for interactive elements. Exclude transform from universal.",
+    "page_load": "Staggered fade-up for dashboard widgets and gallery images."
+  },
+  "iconography": {
+    "library": "lucide-react",
+    "style": "Clean, technical, 1.5px to 2px stroke width."
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "convention": "kebab-case, role-based (e.g., login-form-submit-button, photo-upload-zone)"
+  },
+  "media_assets": {
+    "hero_landing": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/c8eaa2de-1286-4085-83da-27cd0743d2df/images/2988e2c39fec0e7841e77ba546d3ef7be0ad93ebaf1792cc4a6cdf4f909953f0.png",
+      "description": "Abstract, high-contrast Swiss poster style graphic showing a grid of faces being scanned and categorized.",
+      "usage": "Landing page hero section background or prominent side visual."
+    },
+    "feature_photo_organization": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/c8eaa2de-1286-4085-83da-27cd0743d2df/images/01ed45cc4241b631e090709e0f56e3075e64153f22f9c17aae2d2310b879686c.png",
+      "description": "High-end editorial photograph of multiple overlapping polaroids and printed photos of people.",
+      "usage": "Landing page feature section explaining folder organization."
+    },
+    "face_clusters": [
+      {
+        "url": "https://images.unsplash.com/photo-1758874574397-e56dfcfc116d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxpbmRpdmlkdWFsJTIwcG9ydHJhaXQlMjBjbG9zZSUyMHVwJTIwZmFjZXxlbnwwfHx8fDE3NzcyOTgxMjh8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Pessoa 1",
+        "description": "A smiling man with a beard wearing a collared shirt."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769365705774-b933f823f09c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHxpbmRpdmlkdWFsJTIwcG9ydHJhaXQlMjBjbG9zZSUyMHVwJTIwZmFjZXxlbnwwfHx8fDE3NzcyOTgxMjh8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Pessoa 2",
+        "description": "Young woman with long blonde hair looking away"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761961851855-575e74ccfa30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwzfHxpbmRpdmlkdWFsJTIwcG9ydHJhaXQlMjBjbG9zZSUyMHVwJTIwZmFjZXxlbnwwfHx8fDE3NzcyOTgxMjh8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Pessoa 3",
+        "description": "Close-up black and white portrait of an elderly man."
+      },
+      {
+        "url": "https://images.unsplash.com/flagged/photo-1579924711789-872f06ecf220?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxpbmRpdmlkdWFsJTIwcG9ydHJhaXQlMjBjbG9zZSUyMHVwJTIwZmFjZXxlbnwwfHx8fDE3NzcyOTgxMjh8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Pessoa 4",
+        "description": "woman with red lipstick and red manicure"
+      }
+    ],
+    "dashboard_gallery_samples": [
+      {
+        "url": "https://images.pexels.com/photos/9463864/pexels-photo-9463864.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Three women with face paint illustrating diversity in a stylish studio portrait."
+      },
+      {
+        "url": "https://images.pexels.com/photos/6559905/pexels-photo-6559905.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "A close-up portrait capturing the diversity and intimacy of a couple embracing."
+      }
+    ]
+  },
+  "specific_instructions": {
+    "language": "Portuguese (BR) MUST be used for all copy, placeholders, and UI text.",
+    "cpf_formatting": "CPF input must enforce masking (000.000.000-00).",
+    "phone_formatting": "Phone input must enforce masking ((00) 00000-0000).",
+    "photo_upload": "Use a drag-and-drop zone with clear visual affordances (dashed border, subtle background tint on drag over).",
+    "face_detection_overlays": "In the gallery, photos that have detected faces should display a subtle bounding box or a small badge/icon over the image to indicate AI processing is complete.",
+    "navigation": "The dashboard must have a fixed sidebar with clear links: Resumo (Dashboard), Fotos (Gallery), Rostos (Faces), Pastas (Folders), Configurações (Settings).",
+    "empty_states": "Ensure well-designed empty states for Pastas and Rostos before any photos are uploaded, explaining the AI process."
+  }
+}
